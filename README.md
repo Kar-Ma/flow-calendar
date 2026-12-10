@@ -6,14 +6,21 @@ A whole year on one sheet of paper. Weeks run continuously across the change of 
 
 ![Writing on Flow Calendar at home, with the tall paper planner mounted on the wall beside trailing plants.](images/calendar-at-home.jpg)
 
+## New for 2027 · Aqua Splash
+
+Inspired by PANTONE 14-4812 Aqua Splash, Pantone’s Color of the Year 2027. The vertical year and shaded weekends carry the blue-green through the continuous grid. [See the artwork in Paper](https://app.paper.design/file/01M6EBB7VGF677P586FWBEENPY/Pa4/a13X5).
+
+![Aqua Splash calendar detail](images/aqua-splash.jpg)
+
 ## Choose your edition
 
-The **2027 edition** comes in two weights, Bold and Subtle, and six colours. Both use the same 40 × 100 cm sheet. Pick an SVG to edit, or take a Bold PDF straight to a print shop.
+The **2027 edition** comes in two weights, Bold and Subtle, across the original six colours, plus a seventh Bold colourway, Aqua Splash. Both use the same 40 × 100 cm sheet. Pick an SVG to edit, or take a Bold PDF straight to a print shop.
 
 ![All twelve calendars, with Bold across the top and Subtle below. From left to right in each row: Crimson, Forest, Midnight, Sunlight, Plum and Graphite.](preview.jpg)
 
 | Colour | Bold SVG | Subtle SVG | Print PDF |
 | --- | --- | --- | --- |
+| Aqua Splash · new | [Bold](editable/bold-aqua-splash.svg) | — | [Print](print/Flow-Calendar-2027-Bold-aqua-splash-40x100cm-3mm-bleed-CMYK-Printcom.pdf) |
 | Crimson | [Bold](editable/bold-crimson.svg) | [Subtle](editable/subtle-crimson.svg) | [Print](print/Flow-Calendar-2027-Bold-crimson-40x100cm-3mm-bleed-CMYK-Printcom.pdf) |
 | Forest | [Bold](editable/bold-forest.svg) | [Subtle](editable/subtle-forest.svg) | [Print](print/Flow-Calendar-2027-Bold-forest-40x100cm-3mm-bleed-CMYK-Printcom.pdf) |
 | Midnight | [Bold](editable/bold-midnight.svg) | [Subtle](editable/subtle-midnight.svg) | [Print](print/Flow-Calendar-2027-Bold-midnight-40x100cm-3mm-bleed-CMYK-Printcom.pdf) |
