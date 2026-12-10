@@ -1,25 +1,46 @@
-# Flow Calendar 2027
+# Flow Calendar
 
-A 40 × 100 cm wall calendar by MOKA Studios. Continuous weeks run through the year, with writable day cells and shaded weekends. Choose Bold or Subtle in Crimson, Forest, Midnight, Sunlight, Plum or Graphite.
+A whole year on one sheet of paper. Weeks run continuously across the change of month, so a trip that starts in April and ends in May still reads as one stretch of time. Shaded weekends give the grid a rhythm, with room in each day to write by hand.
 
-![All twelve Flow Calendar 2027 designs](preview.jpg)
+[Download the current edition](../../releases/latest) · [Browse the editable designs](editable) · [Get a printed calendar](https://shop.karthikmahadevan.com/flow-calendar)
 
-## Edit a calendar
+![Writing on Flow Calendar at home, with the tall paper planner mounted on the wall beside trailing plants.](images/calendar-at-home.jpg)
 
-[Download the complete edition](https://github.com/Kar-Ma/flow-calendar-design/archive/refs/tags/2027-v1.zip). Unzip it, install [DM Sans](fonts/DMSans.ttf), and open one of the [twelve SVGs](editable) in a vector editor such as Inkscape. Use the text tool to change a label or select a day cell to change its fill. Save a copy as SVG to keep the text and shapes editable. Each document is 400 × 1000 mm.
+## Choose your edition
 
-[View the final artboards in Paper](https://app.paper.design/file/01M6EBB7VGF677P586FWBEENPY/p-2-0). Visitors can view the page signed out. Paper asks visitors to sign in to edit. The repository includes the [original Paper JSX snapshots](paper) and independent SVG editions for editing without an account.
+The **2027 edition** comes in two weights, Bold and Subtle, and six colours. Both use the same 40 × 100 cm sheet. Pick an SVG to edit, or take a Bold PDF straight to a print shop.
 
-## Print a calendar
+| Colour | Bold SVG | Subtle SVG | Print PDF |
+| --- | --- | --- | --- |
+| Crimson | [Bold](editable/bold-crimson.svg) | [Subtle](editable/subtle-crimson.svg) | [Print](print/Flow-Calendar-2027-Bold-crimson-40x100cm-3mm-bleed-CMYK-Printcom.pdf) |
+| Forest | [Bold](editable/bold-forest.svg) | [Subtle](editable/subtle-forest.svg) | [Print](print/Flow-Calendar-2027-Bold-forest-40x100cm-3mm-bleed-CMYK-Printcom.pdf) |
+| Midnight | [Bold](editable/bold-midnight.svg) | [Subtle](editable/subtle-midnight.svg) | [Print](print/Flow-Calendar-2027-Bold-midnight-40x100cm-3mm-bleed-CMYK-Printcom.pdf) |
+| Sunlight | [Bold](editable/bold-sunlight.svg) | [Subtle](editable/subtle-sunlight.svg) | [Print](print/Flow-Calendar-2027-Bold-sunlight-40x100cm-3mm-bleed-CMYK-Printcom.pdf) |
+| Plum | [Bold](editable/bold-plum.svg) | [Subtle](editable/subtle-plum.svg) | [Print](print/Flow-Calendar-2027-Bold-plum-40x100cm-3mm-bleed-CMYK-Printcom.pdf) |
+| Graphite | [Bold](editable/bold-graphite.svg) | [Subtle](editable/subtle-graphite.svg) | [Print](print/Flow-Calendar-2027-Bold-graphite-40x100cm-3mm-bleed-CMYK-Printcom.pdf) |
 
-Choose a colour from the [six Bold print PDFs](print). Give the single-page PDF to your print shop. Specify portrait, 400 × 1000 mm finished size, 100% scale and 3 mm bleed on every edge. The supplied 406 × 1006 mm sheet includes that bleed. The files are CMYK. For a writable surface, ask for a sample of uncoated stock and try your usual pen.
+[See all twelve designs side by side](preview.jpg).
 
-[Buy the printed calendar from MOKA Studios](https://shop.karthikmahadevan.com/flow-calendar).
+![Three views of the printed calendar: a stack showing the colourways, a close-up of handwritten plans, and the calendar in use at home.](images/paper-and-ink.jpg)
 
-## Licence and credit
+## Make it yours
 
-The calendar artwork, editable SVGs, Paper snapshots, previews and print PDFs are licensed under [Creative Commons Attribution–ShareAlike 4.0 International](LICENSE). You can print, adapt, share and sell the calendars. Credit the designer, link the licence, indicate changes and distribute shared adaptations under the same or a compatible licence.
+Download the source ZIP from the [release page](../../releases/latest), install the included [DM Sans typeface](fonts/DMSans.ttf), and open an SVG in a vector editor such as Inkscape. Each date is live text and each day cell has its own fill. To personalise a copy, try changing a weekday label or colouring the cells for an upcoming trip.
 
-Suggested credit: “Flow Calendar 2027 by MOKA Studios, [original design](https://github.com/Kar-Ma/flow-calendar-design), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).” When sharing a modified edition, add a short note describing your changes.
+For a **different year**, start with an editable copy. Move the first day of each month to its new weekday, adjust the month outlines and weekend shading, and check February for a leap day. Update the year lettering and check the whole grid against a calendar for that year before printing.
 
-DM Sans is distributed under its [SIL Open Font License](fonts/OFL.txt).
+You can also [view the original artboards in Paper](https://app.paper.design/file/01M6EBB7VGF677P586FWBEENPY/p-2-0) or browse their [JSX snapshots](paper). Paper allows signed-out viewing and prompts visitors to sign in to edit. The SVGs can be edited offline.
+
+## At the print shop
+
+Ask for a **400 × 1000 mm portrait print at 100% scale**. Each Bold PDF is a single CMYK page with 3 mm bleed on every edge, giving a supplied sheet size of 406 × 1006 mm. If you plan to write on yours, try your usual pen on an uncoated stock sample before choosing the paper.
+
+## Share an adaptation
+
+Made a new year, translated the labels, or found a date that needs correcting? [Open an issue](../../issues) with the edition, colour and a preview. For a new edition, include the editable artwork so the next person can build on it.
+
+The calendar artwork, SVGs, Paper snapshots, design previews and print PDFs are available under [Creative Commons Attribution–ShareAlike 4.0](LICENSE). You can print, adapt, share and sell the calendars. Credit the designer, link the licence, describe your changes and share distributed adaptations under the same or a compatible licence.
+
+> [Flow Calendar](https://github.com/Kar-Ma/flow-calendar-design) by MOKA Studios, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+The bundled font has its own [SIL Open Font License](fonts/OFL.txt).
