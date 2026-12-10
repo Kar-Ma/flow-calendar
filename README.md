@@ -10,6 +10,8 @@ A whole year on one sheet of paper. Weeks run continuously across the change of 
 
 The **2027 edition** comes in two weights, Bold and Subtle, and six colours. Both use the same 40 × 100 cm sheet. Pick an SVG to edit, or take a Bold PDF straight to a print shop.
 
+![All twelve calendars, with Bold across the top and Subtle below. From left to right in each row: Crimson, Forest, Midnight, Sunlight, Plum and Graphite.](preview.jpg)
+
 | Colour | Bold SVG | Subtle SVG | Print PDF |
 | --- | --- | --- | --- |
 | Crimson | [Bold](editable/bold-crimson.svg) | [Subtle](editable/subtle-crimson.svg) | [Print](print/Flow-Calendar-2027-Bold-crimson-40x100cm-3mm-bleed-CMYK-Printcom.pdf) |
@@ -19,7 +21,13 @@ The **2027 edition** comes in two weights, Bold and Subtle, and six colours. Bot
 | Plum | [Bold](editable/bold-plum.svg) | [Subtle](editable/subtle-plum.svg) | [Print](print/Flow-Calendar-2027-Bold-plum-40x100cm-3mm-bleed-CMYK-Printcom.pdf) |
 | Graphite | [Bold](editable/bold-graphite.svg) | [Subtle](editable/subtle-graphite.svg) | [Print](print/Flow-Calendar-2027-Bold-graphite-40x100cm-3mm-bleed-CMYK-Printcom.pdf) |
 
-[See all twelve designs side by side](preview.jpg).
+## Why I made it
+
+I wanted a calendar we could write on together at home. If we were away from the 29th to the 3rd, I wanted to draw one line through the whole trip. I liked the way Duncan Shotton’s *52 Weekends* kept weeks together. I couldn’t find quite the calendar I wanted for our wall, so I made one myself.
+
+I drew it on my laptop at the dining table, with the latest test prints beside me. From my chair I could check whether there was room to write in a day. From across the room I could see whether the months were easy to find. That’s how I settled on the year running up the side and the quiet bands of colour marking the weekends.
+
+— Karthik
 
 ![Three views of the printed calendar: a stack showing the colourways, a close-up of handwritten plans, and the calendar in use at home.](images/paper-and-ink.jpg)
 
