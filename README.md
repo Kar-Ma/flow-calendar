@@ -41,6 +41,6 @@ Made a new year, translated the labels, or found a date that needs correcting? [
 
 The calendar artwork, SVGs, Paper snapshots, design previews and print PDFs are available under [Creative Commons Attribution–ShareAlike 4.0](LICENSE). You can print, adapt, share and sell the calendars. Credit the designer, link the licence, describe your changes and share distributed adaptations under the same or a compatible licence.
 
-> [Flow Calendar](https://github.com/Kar-Ma/flow-calendar-design) by MOKA Studios, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+> [Flow Calendar](https://github.com/Kar-Ma/flow-calendar) by MOKA Studios, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 The bundled font has its own [SIL Open Font License](fonts/OFL.txt).
